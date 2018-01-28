@@ -31,7 +31,7 @@ Welcome to the gsf wiki!
 ***
 
 # Build & Install
-* linux
+* [linux](https://github.com/pojol/gsf/wiki/build_linux)
 * windows
 
 ***
