@@ -30,5 +30,11 @@ Welcome to the gsf wiki!
 
 ***
 
+# Build & Install
+* linux
+* windows
+
+***
+
 # Information
 * Change Log
