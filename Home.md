@@ -32,7 +32,7 @@ Welcome to the gsf wiki!
 ***
 
 # Build & Install
-* [linux](https://github.com/pojol/gsf/wiki/build_linux)
+* [linux](https://github.com/pojol/gsf/wiki/Utils_BuildLinux)
 * windows
 
 ***
