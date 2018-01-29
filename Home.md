@@ -9,9 +9,9 @@ Welcome to the gsf wiki!
 
 # Event
 > 在框架中所有模块([Module](https://github.com/pojol/gsf/wiki/Core_Module))之间的交互都必须使用Event
-* listen
-* dispatch
-* rpc
+* [listen](https://github.com/pojol/gsf/wiki/Core_Events)
+* [dispatch](https://github.com/pojol/gsf/wiki/Core_Events)
+* [rpc](https://github.com/pojol/gsf/wiki/Core_Events)
 
 ***
 
