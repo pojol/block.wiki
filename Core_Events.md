@@ -51,7 +51,7 @@ res = dispatch(target_module_id, event_id, evpack:xxx( ... ))
 ```
 
 ## rpc
-> 跨进程事件
+> 跨进程事件,在App::Config 中可以配置rpc消息的超时时间.
 
 |-|-|
 |:----|:----|
