@@ -4,10 +4,11 @@ Welcome to the gsf wiki!
 ***
 
 # Args (iostream
-> 在框架中所有的事件交互参数类型都是[Args](https://github.com/pojol/gsf/wiki/args)，Args由ArgsPool进行分配和回收。
+> 在框架中所有的事件交互参数类型都是[Args](https://github.com/pojol/gsf/wiki/args)，Args由[ArgsPool](https://github.com/pojol/gsf/wiki/args_pool)进行分配和回收。
 ***
 
 # Event
+> 在框架中所有模块(Module)之间的交互都必须使用Event
 * listen
 * dispatch
 * rpc
