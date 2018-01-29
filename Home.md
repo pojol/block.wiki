@@ -16,7 +16,7 @@ Welcome to the gsf wiki!
 ***
 
 # App
-
+> 每个[App](https://github.com/pojol/gsf/wiki/Core_Application)代理一个进程，管理所有模块的创建，销毁，还有状态变化。
 ***
 
 # Modules
