@@ -3,9 +3,6 @@
 
 ***
 
-## Connector
-> 表示一个Tcp的连接端
-
 ### interface
 * [make_connector](https://github.com/pojol/gsf/wiki/Events#network)
 * [send](https://github.com/pojol/gsf/wiki/Events#network)
@@ -13,7 +10,8 @@
 * [new_connect](https://github.com/pojol/gsf/wiki/Events#network)
 * [dis_connect](https://github.com/pojol/gsf/wiki/Events#network)
 
-
+## Connector
+> 表示一个Tcp的连接端
 ```c++
 // 示例代码：用c++使用Connector （lua 和 c++ 都是差不多的形式， 完整代码在gsf::sample::echo
 
@@ -41,14 +39,6 @@ dispatch(connector_m_, eid::network::make_connector, gsf::make_args(module_id, "
 ## Acceptor
 > 表示一个Tcp的接收端
 
-|事件名|注释|参数列表|事件类型|返回值|状态
-|:----|:----|:----|:----|:----|:----
-|make_acceptor| 创建一个连接器| module_id, ip, port| dispatch | succ, reason| ✔
-|send| 发送一条网络消息 | fd, msg_id, msg_block | dispatch | nil | ✔
-|recv| 接收到一条网络消息| fd, msg_id, msg_block | listen | nil | ✔
-|new_connect| 监听到有一个新的连接 | fd | listen | nil | ✔
-|dis_connect| 某个连接断开 | fd | listen | fd, reason | ✔
-|kick_connect| 从接收端踢掉某个连接 | fd | dispatch | succ, reason | ✖
 ``` lua
 -- 示例代码：用lua使用Acceptor， 完整代码在gsf::sample::echo
 
