@@ -30,6 +30,10 @@ Welcome to the gsf wiki!
 
 ***
 
+[接口手册](https://github.com/pojol/gsf/wiki/Events)
+
+***
+
 # Build & Install
 * [linux](https://github.com/pojol/gsf/wiki/Utils_BuildLinux)
 * windows
