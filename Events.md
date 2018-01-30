@@ -1,6 +1,19 @@
 ## app
 > app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
 
+|接口名|注释|参数列表|返回值|状态
+|:----|:----|:----|:----|:----
+|get_app_name|获得进程的名称|nil|string|✔
+|get_module|通过名字获取某个Module的实例ID， 仅支持静态创建的Module| module_name | module_id | ✔
+|get_machine|获取进程的机器ID|nil|machine_id|✔
+|get_uuid|获得在集群内产生的唯一ID （需要通过cfg.machine_id 来保证不同实例之间的区别| nil | uuid |✔
+|init_cfg|初始化进程| cfg | nil | ✔
+|create_module|创建一个Module|module_name|nil|✔
+|create_dynamic_module|创建一个动态Module （动态创建的Module同样能保证它的state被分配在不同的帧上| module_type| module_id|✔
+|delete_module| 删除一个Module| module_id| succ | ✔
+|run | 进程的主循环| nil | nil |✔
+|exit| 进程的退出逻辑 | nil | nil | ✖
+
 ## network
 |事件名|注释|参数列表|事件类型|返回值|状态
 |:----|:----|:----|:----|:----|:----
