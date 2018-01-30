@@ -7,3 +7,4 @@
 |recv| 接收到一条网络消息| fd, msg_id, msg_block| listen | nil | ✔
 |new_connect| 连接建立成功| fd | listen | nil | ✔
 |dis_connect| 连接被断开 | fd | listen | fd, reason | ✔
+|kick_connect| 从接收端踢掉某个连接 | fd | dispatch | succ, reason | ✖
