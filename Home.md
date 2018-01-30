@@ -21,7 +21,7 @@ Welcome to the gsf wiki!
 
 # Modules
 * core
-* network
+* [network](https://github.com/pojol/gsf/wiki/Modules_Network)
 * distributed
 * luaProxy
 * timer
