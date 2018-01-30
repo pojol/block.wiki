@@ -7,11 +7,11 @@
 > 表示一个Tcp的连接端
 
 ### interface
-* [make_connector](https://github.com/pojol/gsf/wiki/_new#network)
-* [send](https://github.com/pojol/gsf/wiki/_new#network)
-* [recv](https://github.com/pojol/gsf/wiki/_new#network)
-* [new_connect](https://github.com/pojol/gsf/wiki/_new#network)
-* [dis_connect](https://github.com/pojol/gsf/wiki/_new#network)
+* [make_connector](https://github.com/pojol/gsf/wiki/Events#network)
+* [send](https://github.com/pojol/gsf/wiki/Events#network)
+* [recv](https://github.com/pojol/gsf/wiki/Events#network)
+* [new_connect](https://github.com/pojol/gsf/wiki/Events#network)
+* [dis_connect](https://github.com/pojol/gsf/wiki/Events#network)
 
 
 ```c++
