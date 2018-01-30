@@ -1,4 +1,4 @@
-**Network**
+##Network
 > gsf上目前的网络模块是基于libevent实现的，目前只支持TCP协议。
 
 ***
@@ -10,7 +10,7 @@
 * [new_connect](https://github.com/pojol/gsf/wiki/Events#network)
 * [dis_connect](https://github.com/pojol/gsf/wiki/Events#network)
 
-## Connector
+### Connector
 > 表示一个Tcp的连接端
 ```c++
 // 示例代码：用c++使用Connector （lua 和 c++ 都是差不多的形式， 完整代码在gsf::sample::echo
@@ -36,7 +36,7 @@ dispatch(connector_m_, eid::network::make_connector, gsf::make_args(module_id, "
 ```
 
 
-## Acceptor
+### Acceptor
 > 表示一个Tcp的接收端
 
 ``` lua
