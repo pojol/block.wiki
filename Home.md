@@ -20,7 +20,7 @@ Welcome to the gsf wiki!
 ***
 
 # Modules
-* [network](https://github.com/pojol/gsf/wiki/Modules_Network)
+* [network](https://github.com/pojol/gsf/wiki/Modules_Network_TCP)
 * distributed
 * luaProxy
 * timer
