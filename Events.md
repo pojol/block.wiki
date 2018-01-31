@@ -4,16 +4,13 @@
 
 [network](#network) 
 > 网络模块， 基于libevent实现目前只支持TCP协议
-<br />
 
 [distributed](#distributed) 
 > 分布式相关模块主要包含Node（进程之间访问的代理，Coordinator（负载均衡， election（选主,暂未实现
-<br />
 
 [node](#node) <br />
 [timer](#timer) 
 > 时钟模块
-<br />
 
 [lua](#lua_proxy) <br />
 [log](#logger) <br />
