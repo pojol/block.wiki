@@ -1,17 +1,26 @@
 [app](#app) <br />
+> app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
 <br />
-[network](#network) <br />
-[distributed](#distributed) <br />
+
+[network](#network) 
+> 网络模块， 基于libevent实现目前只支持TCP协议
+<br />
+
+[distributed](#distributed) 
+> 分布式相关模块主要包含Node（进程之间访问的代理，Coordinator（负载均衡， election（选主,暂未实现
+<br />
+
 [node](#node) <br />
-[timer](#timer) <br />
+[timer](#timer) 
+> 时钟模块
+<br />
+
 [lua](#lua_proxy) <br />
 [log](#logger) <br />
 [mysql](#mysql_proxy) <br />
 [redis](#redis_proxy) <br />
 
 ## app
-> app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
-
 |接口名|注释|参数列表|返回值|状态
 |:----|:----|:----|:----|:----
 |get_app_name|获得进程的名称|nil|string|✔
@@ -26,8 +35,6 @@
 |exit| 进程的退出逻辑 | nil | nil | ✖
 
 ## network
-> 网络模块， 基于libevent实现目前只支持TCP协议
-
 |事件名|注释|参数列表|事件类型|返回值|状态
 |:----|:----|:----|:----|:----|:----
 |make_connector| 创建一个连接器|module_id<br/> ip<br/> port| dispatch| succ<br/> reason | ✔
@@ -38,8 +45,6 @@
 |kick_connect| 从接收端踢掉某个连接 | fd | dispatch | succ<br/> reason | ✖
 
 ## distributed
-> 分布式相关模块主要包含Node（进程之间访问的代理，Coordinator（负载均衡， election（选主,暂未实现
-
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
 |coordinat_regist|将Node（封装跨进程相关服务的类）绑定到Coordinator| node_type<br/> node_id<br/> root_ip<br/> root_port<br/> [{module_name, module_id, module_fautre} ..] | rpc | args <br/> progress<br/> succ | ✔
@@ -50,8 +55,6 @@
 |mysql_update| 更新表 | table_name<br/> table_id<br/> [{key,value} .. ] | rpc | nil | ✔
 
 ## timer
-> 时钟模块
-
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
 |delay_milliseconds| 延时若干秒触发| module_id<br/> milliseconds| dispatch| timer_id | ✔ |
