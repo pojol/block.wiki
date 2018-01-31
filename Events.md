@@ -65,3 +65,10 @@
 |delay_month| 延时一月触发|module_id<br/> day<br/> hour<br/> minute| dispatch| timer_id | ✖
 |remove_timer| 从Timer列表中移除某个Timer| timer_id | dispatch | succ | ✔
 |timer_arrive| 触发Timer | nil | listen | timer_id|✔
+
+## luaProxy
+|事件名|注释|参数列表|事件类型|返回值|状态|
+|:----|:----|:----|:----|:----|:----
+|create| 创建一个lua module|module_id<br/> script_dir<br/> script_name<br/>| dispatch | succ | ✔ 
+|reload| 重载一个lua module，重载会先走退出流程保留module_id后在重新创建一个新的lua module| module_id | dispatch | succ | ✔ 
+|destory| 销毁一个lua module| module_id | dispatch| succ | ✔ 
