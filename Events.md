@@ -1,8 +1,8 @@
 [app](#app) <br />
 <br />
 [network](#network) <br />
-[timer](#timer) <br />
 [distributed](#distributed) <br />
+[timer](#timer) <br />
 
 ## app
 > app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
