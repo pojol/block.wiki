@@ -2,6 +2,7 @@
 <br />
 [network](#network) <br />
 [timer](#timer) <br />
+[distributed](#distributed) <br />
 
 ## app
 > app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
@@ -22,13 +23,22 @@
 ## network
 |事件名|注释|参数列表|事件类型|返回值|状态
 |:----|:----|:----|:----|:----|:----
-|make_connector| 创建一个连接器|module_id, ip, port| dispatch| succ, reason | ✔
-|send| 发送一条网络消息(如果是connector则不需要传入fd | fd, msg_id, msg_block | dispatch | nil | ✔
-|recv| 接收到一条网络消息| fd, msg_id, msg_block| listen | nil | ✔
+|make_connector| 创建一个连接器|module_id<br/> ip<br/> port| dispatch| succ<br/> reason | ✔
+|send| 发送一条网络消息(如果是connector则不需要传入fd | fd<br/> msg_id<br/> msg_block | dispatch | nil | ✔
+|recv| 接收到一条网络消息| fd<br/> msg_id<br/> msg_block| listen | nil | ✔
 |new_connect| 连接建立成功| fd | listen | nil | ✔
-|dis_connect| 连接被断开 | fd | listen | fd, reason | ✔
-|kick_connect| 从接收端踢掉某个连接 | fd | dispatch | succ, reason | ✖
+|dis_connect| 连接被断开 | fd | listen | fd<br/> reason | ✔
+|kick_connect| 从接收端踢掉某个连接 | fd | dispatch | succ<br/> reason | ✖
 
+## distributed
+|事件名|注释|参数列表|事件类型|返回值|状态|
+|:----|:----|:----|:----|:----|:----
+|coordinat_regist|将Node（封装跨进程相关服务的类）绑定到Coordinator| node_type<br/> node_id<br/> root_ip<br/> root_port<br/> [{module_name, module_id, module_fautre} ..] | rpc | args <br/> progress<br/> succ | ✔
+|coordinat_unregit| 解除Node 和 Coordinator之间的绑定 | node_id | rpc | args<br/> progress<br/> succ | ✔
+|coordinat_adjust_weight | 调整Node在Coordinator中的权重 | node_id<br/> module_name<br/> module_fature<br/> weight| rpc | args<br/> progress<br/> succ | ✔
+|coordinat_select | 在集群中通过module_name挑选一个相对较轻的Node （也可以通过fature指定Node | module_name<br/> modeule_fautre |rpc | args<br/> progress<br/> succ | ✔
+|mysql_query | 执行一条sql语句 | module_id<br/> sql | rpc | args<br/> progress<br/> succ | ✔
+|mysql_update| 更新表 | table_name<br/> table_id<br/> [{key,value} .. ] | rpc | nil | ✔
 
 ## timer
 |事件名|注释|参数列表|事件类型|返回值|状态|
