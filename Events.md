@@ -43,8 +43,8 @@
 ## timer
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
-|delay_milliseconds| 延时若干秒触发| module_id, milliseconds| dispatch| timer_id | ✔ |
-|delay_day| 延时一天触发|module_id, hour, minute| dispatch | timer_id | ✖
-|delay_month| 延时一月触发|module_id, day, hour, minute| dispatch| timer_id | ✖
+|delay_milliseconds| 延时若干秒触发| module_id<br/> milliseconds| dispatch| timer_id | ✔ |
+|delay_day| 延时一天触发|module_id<br/> hour<br/> minute| dispatch | timer_id | ✖
+|delay_month| 延时一月触发|module_id<br/> day<br/> hour<br/> minute| dispatch| timer_id | ✖
 |remove_timer| 从Timer列表中移除某个Timer| timer_id | dispatch | succ | ✔
 |timer_arrive| 触发Timer | nil | listen | timer_id|✔
