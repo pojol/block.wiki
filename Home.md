@@ -35,9 +35,7 @@ Welcome to the gsf wiki!
 [开发日志](https://github.com/pojol/gsf/wiki/DevLog)
 ***
 
-# Build & Install
-* [linux](https://github.com/pojol/gsf/wiki/Utils_BuildLinux)
-* windows
+
 
 ***
 
