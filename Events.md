@@ -8,14 +8,20 @@
 [distributed](#distributed) 
 > 分布式相关模块主要包含Node（进程之间访问的代理，Coordinator（负载均衡， election（选主,暂未实现
 
-[node](#node) <br />
 [timer](#timer) 
 > 时钟模块
 
-[lua](#lua_proxy) <br />
-[log](#logger) <br />
-[mysql](#mysql_proxy) <br />
-[redis](#redis_proxy) <br />
+[lua](#lua_proxy)
+> lua 代理模块
+
+[log](#logger)
+> 日志模块
+
+[mysql](#mysql_proxy)
+> Mysql代理模块
+
+[redis](#redis_proxy)
+> Redis代理模块，这里主要提供两个功能 1. 减少sql中的update次数 2. 灾备
 
 ## app
 |接口名|注释|参数列表|返回值|状态
