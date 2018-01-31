@@ -17,7 +17,7 @@
 [log](#logger)
 > 日志模块
 
-[mysql](#mysqlProxy)
+[mysql](#mysqlproxy)
 > Mysql代理模块
 
 [redis](#redis_proxy)
