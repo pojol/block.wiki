@@ -2,7 +2,12 @@
 <br />
 [network](#network) <br />
 [distributed](#distributed) <br />
+[node](#node) <br />
 [timer](#timer) <br />
+[lua](#lua_proxy) <br />
+[log](#logger) <br />
+[mysql](#mysql_proxy) <br />
+[redis](#redis_proxy) <br />
 
 ## app
 > app 接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
