@@ -12,7 +12,7 @@
 > 时钟模块
 
 [lua](#lua_proxy)
-> lua 代理模块
+> lua 代理模块 支持创建，销毁，重载 Lua虚拟机 （每一个虚拟机 = 一个gsf::module
 
 [log](#logger)
 > 日志模块
