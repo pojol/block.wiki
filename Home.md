@@ -33,8 +33,6 @@ Welcome to the gsf wiki!
 [接口手册](https://github.com/pojol/gsf/wiki/Events)
 [开发指南](https://github.com/pojol/gsf/wiki/Guide)
 [开发日志](https://github.com/pojol/gsf/wiki/DevLog)
-***
-
 
 
 ***
