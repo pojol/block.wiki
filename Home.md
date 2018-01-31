@@ -38,4 +38,4 @@ Welcome to the gsf wiki!
 ***
 
 # Information
-* Change Log
+* [Change Log](https://github.com/pojol/gsf/wiki/ChangeLog)
