@@ -6,7 +6,7 @@
 - [ ] 完成各个事件的性能测试报告
 - [ ] network 模块中kick事件的实现
 - [ ] luaProxy 模块中reload 事件修改，需要保留module_id (event层需要通过module的状态对事件的分发采取不同的策略， 创建Module的时候需要添加手动传入ID的接口
-- [ ] timer 模块中 delay_day 还有 delay_week 事件的实现
+- [x] timer 模块中 delay_day 还有 delay_week 事件的实现
 - [ ] redis 相关的逻辑接入 （之前用的策略需要废弃部分
 - [ ] 编译相关 windows上的自动化部署
 - [ ] 模块的进入退出流程测试， 这里要保证每个模块的状态同步给其他模块知晓
