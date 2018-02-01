@@ -23,7 +23,7 @@ Welcome to the gsf wiki!
 
 # Modules
 * [network](https://github.com/pojol/gsf/wiki/Modules_Network_TCP)
-* distributed
+* [distributed](https://github.com/pojol/gsf/wiki/Modules_Distributed)
 * luaProxy
 * [timer](https://github.com/pojol/gsf/wiki/Modules_Timer)
 * mysqlProxy
