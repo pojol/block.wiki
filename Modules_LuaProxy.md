@@ -1,5 +1,5 @@
 ## LuaProxy
-> 本模块主要代理了C++层和lua层的交互，使用 *sol2* 完成绑定，跨语言数据的传输使用二进制数据块， 数据格式化还是采用的Args但是在C++层的ArgsPtr不会传递到lua层（会导致内存释放问题）， 所以数据上的交互会经过一次pack,unpack过程。
+> 本模块主要代理了C++层和lua层的交互，使用 *sol2* 完成绑定，跨语言数据的传输使用二进制数据块， 数据格式化还是采用的Args但是在C++层的ArgsPtr不会传递到lua层（会导致内存释放问题）， 所以跨语言数据上的交互会经过一次pack,unpack过程。
 
 ### Interface
 * [create](https://github.com/pojol/gsf/wiki/Events#luaproxy)
