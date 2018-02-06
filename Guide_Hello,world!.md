@@ -23,7 +23,7 @@ public:
 	{
 		dispatch(luaproxy_m_
                      , eid::lua_proxy::create
-                     , gsf::make_args(get_module_id(), "test_timer.lua"));
+                     , gsf::make_args(get_module_id(), "test.lua"));
 	}
 
 	void shut()
@@ -61,7 +61,7 @@ int main()
 }
 
 ```
-> test.lua
+> test.lua 将脚本文件放置在 可执行程序当前目录的 script目录下。
 
 ```lua
 module = {
