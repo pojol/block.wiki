@@ -21,12 +21,16 @@ public:
 
 	void init()
 	{
-		dispatch(luaproxy_m_, eid::lua_proxy::create, gsf::make_args(get_module_id(), "test_timer.lua"));
+		dispatch(luaproxy_m_
+                     , eid::lua_proxy::create
+                     , gsf::make_args(get_module_id(), "test_timer.lua"));
 	}
 
 	void shut()
 	{
-		dispatch(luaproxy_m_, eid::lua_proxy::destroy, gsf::make_args(get_module_id()));
+		dispatch(luaproxy_m_
+                     , eid::lua_proxy::destroy
+                     , gsf::make_args(get_module_id()));
 	}
 
 private :
