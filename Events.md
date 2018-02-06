@@ -69,7 +69,7 @@
 ## luaProxy
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
-|create| 创建一个lua module|module_id<br/> script_dir<br/> script_name<br/>| dispatch | succ | ✔ 
+|create| 创建一个lua module|module_id<br/> script_name<br/>| dispatch | succ | ✔ 
 |reload| 重载一个lua module，重载会先走退出流程保留module_id后在重新创建一个新的lua module| module_id | dispatch | succ | ✔ 
 |destory| 销毁一个lua module| module_id | dispatch| succ | ✔ 
 
