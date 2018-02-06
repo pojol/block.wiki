@@ -44,7 +44,6 @@ int main()
 	app.init_cfg(cfg);
 
 	APP.create_module(new gsf::modules::LogModule);
-	APP.create_module(new gsf::modules::TimerModule);
         APP.create_module(new gsf::modules::LuaProxyModule);
 	
         APP.create_module(new TestLuaModule);
