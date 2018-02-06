@@ -15,6 +15,10 @@ Welcome to the gsf wiki!
 ✦ [listen](https://github.com/pojol/gsf/wiki/Core_Events) <br/>
 ✦ [dispatch](https://github.com/pojol/gsf/wiki/Core_Events) <br/>
 ✦ [rpc](https://github.com/pojol/gsf/wiki/Core_Events) <br/>
+<br/>
+
+getEv
+> 通过这个接口可以获得本进程内的 *event* 实例（函数指针），在需要高频调用的时候可以使用这个接口优化（但这个接口会一定程度破坏黑盒的结构，不太推荐使用除非在性能到达瓶颈无法优化时。  在使用 *event* 实例一定要注意在模块销毁后**解除引用**
 
 ***
 
