@@ -1,6 +1,28 @@
+> gsf中创建一个基于脚本的hello,world应用大致分以下几步
+1. 构建，配置App
+2. 添加需要依赖的内置Module
+3. 添加控制脚本的Module
+4. 编写脚本， 在脚本中输出hello,world!
+<br/>
 
-> mian.cpp
+1. 
+```c++
+// 构建app
+gsf::Application app;
+// 构建app config, 具体的配置项可看结构内的定义。
+gsf::AppConfig cfg;
+// 通过app config 初始化app
+app.init_cfg(cfg);
+```
+2.
+```c++
+// 创建log module
+APP.create_module(new gsf::modules::LogModule);
+// 创建lua proxy module 用于c++/lua的交互，和lua module的管理。
+APP.create_module(new gsf::modules::LuaProxyModule);
+```
 
+3. 
 ```c++
 class TestLuaModuleCtl
 	: public gsf::Module
@@ -26,41 +48,15 @@ public:
                      , gsf::make_args(get_module_id(), "hello_world.lua"));
 	}
 
-	void shut()
-	{
-		dispatch(luaproxy_m_
-                     , eid::lua_proxy::destroy
-                     , gsf::make_args(get_module_id()));
-	}
-
 private :
 	uint32_t luaproxy_m_ = gsf::ModuleNil;
 };
 
-int main()
-{
-        // 构建app
-	gsf::Application app;
-        // 构建app config, 具体的配置项可看结构内的定义。
-	gsf::AppConfig cfg;
-        // 通过app config 初始化app
-	app.init_cfg(cfg);
-
-        // 创建log module
-	APP.create_module(new gsf::modules::LogModule);
-        // 创建lua proxy module 用于c++/lua的交互，和lua module的管理。
-        APP.create_module(new gsf::modules::LuaProxyModule);
-	
-        // 创建一个lua module 的c++代理， gsf中所有的lua module都需要一个c++代理，用于管理这个lua module的生命周期。
-        APP.create_module(new TestLuaModuleCtl);
-
-        // 运行程序
-	app.run();
-
-	return 0;
-}
-
+// 创建一个lua module 的c++代理， gsf中所有的lua module都需要一个c++代理，用于管理这个lua module的生命周期。
+APP.create_module(new TestLuaModuleCtl);
 ```
+
+4.
 > hello_world.lua 将脚本文件放置在 可执行程序当前目录的 script目录下。
 
 ```lua
