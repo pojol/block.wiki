@@ -7,7 +7,7 @@ class TestLuaModuleCtl
 	, public gsf::IEvent
 {
 public:
-	TestLuaModule()
+	TestLuaModuleCtl()
 		: Module("TestLuaModuleCtl")
 	{}
 
@@ -23,7 +23,7 @@ public:
 	{
 		dispatch(luaproxy_m_
                      , eid::lua_proxy::create
-                     , gsf::make_args(get_module_id(), "test.lua"));
+                     , gsf::make_args(get_module_id(), "hello_world.lua"));
 	}
 
 	void shut()
@@ -61,7 +61,7 @@ int main()
 }
 
 ```
-> test.lua 将脚本文件放置在 可执行程序当前目录的 script目录下。
+> hello_world.lua 将脚本文件放置在 可执行程序当前目录的 script目录下。
 
 ```lua
 module = {
