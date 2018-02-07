@@ -94,3 +94,5 @@ module.after_shut = function()
 end
 
 ```
+
+> 完整代码可在gsf_sample/hello_world 中查看。
