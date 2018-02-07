@@ -41,7 +41,7 @@ int main()
 {
         // 构建app
 	gsf::Application app;
-        // 构建app config
+        // 构建app config, 具体的配置项可看结构内的定义。
 	gsf::AppConfig cfg;
         // 通过app config 初始化app
 	app.init_cfg(cfg);
