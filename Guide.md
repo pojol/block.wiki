@@ -4,7 +4,7 @@
 
 2. [Hello, World!](https://github.com/pojol/gsf/wiki/Guide_Hello,world!)
 
-3. Timer
+3. [Timer](https://github.com/pojol/gsf/wiki/Guide_Timer)
 
 4. Echo
    - client
