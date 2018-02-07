@@ -67,6 +67,9 @@ int main()
 module = {
 	before_init = function(dir) end,
 	init = function() end,
+	execute = function() end,
+	shut = function() end,
+	after_shut = function() end,
 }
 
 module.before_init = function(dir)
@@ -78,7 +81,16 @@ module.before_init = function(dir)
 end
 
 module.init = function()
-	print("hello, gsf!")
+	logInfo("test", "hello, gsf!")
+end
+
+module.execute = function()
+end
+
+module.shut = function()
+end
+
+module.after_shut = function()
 end
 
 ```
