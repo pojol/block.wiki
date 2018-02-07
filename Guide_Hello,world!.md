@@ -2,16 +2,16 @@
 > mian.cpp
 
 ```c++
-class TestLuaModule
+class TestLuaModuleCtl
 	: public gsf::Module
 	, public gsf::IEvent
 {
 public:
 	TestLuaModule()
-		: Module("TestLuaModule")
+		: Module("TestLuaModuleCtl")
 	{}
 
-	virtual ~TestLuaModule() {}
+	virtual ~TestLuaModuleCtl() {}
 
 	void before_init()
 	{
@@ -52,7 +52,7 @@ int main()
         APP.create_module(new gsf::modules::LuaProxyModule);
 	
         // 创建一个lua module 的c++代理， gsf中所有的lua module都需要一个c++代理，用于管理这个lua module的生命周期。
-        APP.create_module(new TestLuaModule);
+        APP.create_module(new TestLuaModuleCtl);
 
         // 运行程序
 	app.run();
