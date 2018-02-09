@@ -2,6 +2,10 @@
 > 客户端所有的逻辑
 ***
 
+1. 获取需要用到的功能模块ID （需初始化时注册进APP
+2. 监听网络相关的消息
+3. 创建连接器
+
 ```lua
 module = {
     before_init = function(dir) end,
