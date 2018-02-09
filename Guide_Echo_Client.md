@@ -1,13 +1,13 @@
 ## client
-
+> 客户端所有的逻辑
 ***
 
 ```lua
 module = {
     before_init = function(dir) end,
-	init = function() end,
-	execute = function() end,
-	shut = function() end,
+    init = function() end,
+    execute = function() end,
+    shut = function() end,
 }
 
 conn_m_ = 0
@@ -22,7 +22,7 @@ module.before_init = function(dir)
     require "utils"
 
     log_m_ = APP:get_module("LogModule")
-	logInfo("client", "log : " .. log_m_)
+    logInfo("client", "log : " .. log_m_)
 
     conn_m_ = APP:get_module("ConnectorModule")
     logInfo("client", "connector module : " .. conn_m_)
@@ -31,16 +31,17 @@ module.before_init = function(dir)
 end
 
 module.init = function()
-
+    -- 监听连接成功
     listen(module_id, eid.network.new_connect, function(args)
         logInfo("client", "new connect fd : " .. args[1])
 
         dispatch(conn_m_, eid.network.send, evpack:send2(1001, "hello"))
     end)
 
+    -- 接收到消息
     listen(module_id, eid.network.recv, function(args)
         _fd = args[1]
-		_msgid = args[2]
+	_msgid = args[2]
 
         logInfo("client", "recv : " .. args[3])
 
