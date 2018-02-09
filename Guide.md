@@ -7,8 +7,8 @@
 3. [Timer](https://github.com/pojol/gsf/wiki/Guide_Timer)
 
 4. Echo
-   - client
-   - server
+   - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
+   - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
 
 5. Distributed
    - select node
