@@ -10,6 +10,9 @@
    - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
    - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
 
+<br/>
+
+> 演示如何将Entity数据进行分片，如何热更一个有状态的lua module，在遇到错误时如何恢复game server。
 5. Entitys
    - client
    - login server
