@@ -10,12 +10,9 @@
    - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
    - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
 
-5. Distributed
-   - select node
-   - adjust weight
-   - reload node
-
-6. Entitys
-   - 切片
-   - 创建/更改
-   - 灾备
+5. Entitys
+   - client
+   - login server
+   - game servers
+   - db server
+   - root server
