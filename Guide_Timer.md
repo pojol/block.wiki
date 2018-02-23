@@ -6,6 +6,8 @@
 
 ***
 
+> 完整代码位于 script/test_timer.lua
+
 1.
 ```lua
 -- 获得log module的id
@@ -41,7 +43,3 @@ function onTimer(args)
 
 end
 ```
-
-<br/>
-
-> 完整代码在 gsf_sample/timer
