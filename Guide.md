@@ -2,7 +2,7 @@
    - [linux](https://github.com/pojol/gsf/wiki/Utils_BuildLinux)
    - windows
 
-> 样例中的代码均在 https://github.com/pojol/gsf_sample 项目中实现。
+> 样例代码实现位于 https://github.com/pojol/gsf_sample
 
 2. [Hello, World!](https://github.com/pojol/gsf/wiki/Guide_Hello,world!)
 
