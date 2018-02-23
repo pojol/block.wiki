@@ -4,9 +4,9 @@
 2. 侦听和发送消息
 3. onTimer
 
-***
-
 > 完整代码位于 script/test_timer.lua
+
+***
 
 1.
 ```lua
