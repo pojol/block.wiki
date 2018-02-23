@@ -42,6 +42,7 @@ getEv
 ✦ [接口手册](https://github.com/pojol/gsf/wiki/Events) <br/>
 ✦ [开发指南](https://github.com/pojol/gsf/wiki/Guide) <br/>
 <br/>
+[FAQ](https://github.com/pojol/gsf/wiki/FAQ) <br/>
 [开发日志](https://github.com/pojol/gsf/wiki/DevLog) <br/>
 
 
