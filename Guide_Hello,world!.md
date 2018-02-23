@@ -5,6 +5,8 @@
 4. 编写脚本， 在脚本中输出hello,world!
 <br/>
 
+> 完整代码位于 script/hello_world.lua
+
 1. 
 ```c++
 #include <core/application.h>
@@ -85,6 +87,3 @@ module.init = function()
 	logInfo("test", "hello, gsf!")
 end
 ```
-<br/>
-
-> 完整代码可在gsf_sample/hello_world 中查看。
