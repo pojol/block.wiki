@@ -78,3 +78,9 @@
 |:----|:----|:----|:----|:----|:----
 |mysql_connect| 连接到mysql | host<br/> user<br/> password<br/> dbName <br/> port<br/> | dispatch | succ | ✔ 
 |mysql_callback| mysql相关查询的返回 | remote_module_id <br/> succ <br/> progress <br/> resBody <br/>| listen | nil | ✔ 
+
+## logger
+|事件名|注释|参数列表|事件类型|返回值|状态|
+|:----|:----|:----|:----|:----|:----
+|print|输出日志|loglv<br/> log<br/>| dispatch| nil | ✔ 
+|nodebug|关闭/打开调试日志| flag | dispatch| nil|✔ 
