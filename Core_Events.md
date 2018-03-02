@@ -3,6 +3,11 @@
 
 ***
 
+## 
+![Image text](http://img.hb.aicdn.com/ad4bd7bfe6240d11cdde563a461540e793c2d15bda9c-9EmRGK_fw658)
+
+***
+
 ## listen
 > 用于侦听其他模块发送的消息
 
