@@ -4,7 +4,7 @@
 ***
 
 ## 
-![Image text](https://github.com/pojol/utils/blob/master/Tmp/gsf_event_uml.png)
+<img src="https://github.com/pojol/utils/blob/master/Tmp/gsf_event_uml.png" width = "50%" />
 
 ***
 
