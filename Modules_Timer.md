@@ -17,10 +17,13 @@
 listen(module_id, eid.timer.timer_arrive, function(args) 
       _timer_id = args[1]
       if _timer_id == millisecond_timer_id then
-            print("on timer " .. _timer_id)
+            DEBUG_LOG("timer", "arrive ", _timer_id)
       end
 end)
 
 -- 创建一个timer 1000毫秒后触发
-millisecond_timer_id = dispatch(timer_m_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(module_id, 1000))[1]
+dispatch(timer_m_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(module_id, 1000), function(args)
+	millisecond_timer_id = args[1]
+	DEBUG_LOG("timer", "timer id", millisecond_timer_id)
+end)
 ```
