@@ -84,6 +84,6 @@ module.before_init = function(dir)
 end
 
 module.init = function()
-	logInfo("test", "hello, gsf!")
+	INFO_LOG("test", "hello, gsf!")
 end
 ```
