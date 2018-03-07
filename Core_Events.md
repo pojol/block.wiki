@@ -19,19 +19,19 @@
 		
 ```c++
  // c++
- listen(module_id, event_id, [&](const gsf::ArgsPtr &args) {		
+ listen(module_id, event_id, [&](gsf::ArgsPtr args, gsf::CallbackFunc callback = null) {		
      auto _xx = args.pop_xx();		
-     ...		
-     		
-     return nullptr;		
+     ...
+
+     //callback(...)
  });		
 ```
 ```lua
  -- lua	
- listen(module_id, event_id, function(args) 		
+ listen(module_id, event_id, function(args, callback) 		
      _xx = args[1]
 
-     return ""		
+     -- callback(...)
  end)
 ```
 
@@ -46,13 +46,17 @@
 
 ```c++
 // c++
-res = dispatch(target_module_id, event_id, gsf::make_args(...))		
-res->pop_xxx()
+dispatch(target_module_id, event_id, gsf::make_args(...), [&](gsf::ArgsPtr args) {
+    res->pop_xxx();
+})		
+
 //...		
 ```		
 ```lua
 -- lua
-res = dispatch(target_module_id, event_id, evpack:xxx( ... ))
+dispatch(target_module_id, event_id, evpack:xxx( ... ), function(args)
+    res = args[1]
+end)
 ```
 
 ## rpc
