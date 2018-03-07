@@ -3,7 +3,7 @@
 
 ***
 
-## 
+## 事件流
 <img src="https://github.com/pojol/utils/blob/master/Tmp/gsf_event_uml.png" width = "60%" />
 
 ***
