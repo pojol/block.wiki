@@ -4,7 +4,7 @@
 ## 必然实现的内容
 - [ ] 需要完成evpack 相关的开发内容， 如果继续往这个方向开发的话，还需要实现基于event格式描述文件自动生成的 evpack解析lua文件。同样备选的方案有基于json的Args方案，但在c++层感觉使用并不会方便。 另外还有messagepack方案备选。
 - [ ] ~~完成各个事件的性能测试报告~~
-- [ ] network 模块中kick事件的实现
+- [x] network 模块中kick事件的实现
 - [ ] luaProxy 模块中reload 事件修改，需要保留module_id (event层需要通过module的状态对事件的分发采取不同的策略， 创建Module的时候需要添加手动传入ID的接口
 - [x] timer 模块中 delay_day 还有 delay_week 事件的实现
 - [ ] redis 相关的逻辑接入 （之前用的策略需要废弃部分
