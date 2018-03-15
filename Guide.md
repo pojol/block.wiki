@@ -12,7 +12,7 @@
    - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
    - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
 
-5. [mysql](https://github.com/pojol/gsf/wiki/Guide_Mysql)
+5. [Mysql](https://github.com/pojol/gsf/wiki/Guide_Mysql)
 
 <br/>
 
