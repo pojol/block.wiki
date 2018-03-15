@@ -17,7 +17,7 @@
 <br/>
 
 > 演示如何将Entity数据进行分片，如何热更一个有状态的lua module，在遇到错误时如何恢复game server。
-5. Entitys
+6. Entitys
    - client
    - login server
    - game servers
