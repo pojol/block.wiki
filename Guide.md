@@ -1,6 +1,5 @@
 1. Build & Install
    - [linux](https://github.com/pojol/gsf/wiki/Utils_BuildLinux)
-   - apple
    - windows
 
 > 样例代码实现位于 https://github.com/pojol/gsf_sample
