@@ -12,6 +12,8 @@
    - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
    - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
 
+5. [mysql](https://github.com/pojol/gsf/wiki/Guide_Mysql)
+
 <br/>
 
 > 演示如何将Entity数据进行分片，如何热更一个有状态的lua module，在遇到错误时如何恢复game server。
