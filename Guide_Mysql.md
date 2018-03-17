@@ -5,6 +5,8 @@
 * mysql_query
 * mysql_update
 
+***
+
 ```lua
 dispatch(mysqlM_, eid.db_proxy.mysql_connect, evpack:mysql_connect(mysql_ip, mysql_usr, mysql_pwd, mysql_name, mysql_port))
 
