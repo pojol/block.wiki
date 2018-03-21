@@ -73,7 +73,7 @@
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
 |connect| 连接到mysql | host<br/> user<br/> password<br/> dbName <br/> port<br/> useCahe<br/> | dispatch | succ | ✔ 
-|callback| mysql相关查询的返回 | execID <br/> succ <br/> progress <br/> resBody <br/>| listen | nil | ✔ 
+|callback| mysql相关查询的返回 | nil | listen | execID <br/> succ <br/> progress <br/> resBody <br/> | ✔ 
 |execSql | 执行一条sql语句 | module_id<br/> sql | dispatch | args<br/> progress<br/> succ | ✔
 |load| 加载表数据 | field<br/> id<br/> | dispatch | execID | ✔
 |insert| 插入行 | field<br/> table_id<br/> [{key,value} .. ] | dispatch | execID | ✔
