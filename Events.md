@@ -56,11 +56,11 @@
 ## timer
 |事件名|注释|参数列表|事件类型|返回值|状态|
 |:----|:----|:----|:----|:----|:----
-|delay_milliseconds| 延时若干秒触发| module_id<br/> milliseconds| dispatch| timer_id | ✔ |
-|delay_day| 延时一天触发|module_id<br/> hour<br/> minute| dispatch | timer_id | ✔
-|delay_month| 延时一月触发|module_id<br/> day<br/> hour<br/> minute| dispatch| timer_id | ✖
-|remove_timer| 从Timer列表中移除某个Timer| timer_id | dispatch | succ | ✔
-|timer_arrive| 触发Timer | nil | listen | timer_id|✔
+|delay_milliseconds| 延时若干秒触发| tag<br/> milliseconds| dispatch| nil| ✔ |
+|delay_day| 延时一天触发|tag<br/> hour<br/> minute| dispatch | nil| ✔
+|delay_month| 延时一月触发|tag<br/> day<br/> hour<br/> minute| dispatch| nil| ✖
+|remove_timer| 从Timer列表中移除某个Timer| tag | dispatch | nil | ✔
+|timer_arrive| 触发Timer | nil | listen | tag |✔
 
 ## luaProxy
 |事件名|注释|参数列表|事件类型|返回值|状态|
