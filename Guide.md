@@ -16,12 +16,9 @@
 
 6. Hotfix
 
-<br/>
-
-> 演示如何将Entity数据进行分片，如何热更一个有状态的lua module，在遇到错误时如何恢复game server。
-7. Entitys
+7. Distributed
    - client
-   - login server
-   - game servers
-   - db server
+   - login server (1 ~ N)
+   - game servers (1 ~ N)
+   - db server (1 ~ N)
    - root server
