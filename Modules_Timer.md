@@ -13,17 +13,17 @@
 ***
 
 ```lua
--- 监听timer到达事件
-listen(module_id, eid.timer.timer_arrive, function(args) 
-      _timer_id = args[1]
-      if _timer_id == millisecond_timer_id then
-            DEBUG_LOG("timer", "arrive ", _timer_id)
-      end
+-- 向mailbox订阅 timer_arrive 消息
+listen(eid.timer.timer_arrive, function(args)
+	
+	if delayTag == args[1] then
+		DEBUG_LOG("timer", "arrive", "tag:" .. tostring(delayTag))
+			
+		dispatch(timerM_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(delayTag, 1000))
+	end
+		
 end)
 
--- 创建一个timer 1000毫秒后触发
-dispatch(timer_m_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(module_id, 1000), function(args)
-	millisecond_timer_id = args[1]
-	DEBUG_LOG("timer", "timer id", millisecond_timer_id)
-end)
+-- 向timer模块申请一个 延时1000毫秒的timer
+dispatch(timerM_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(delayTag, 1000))
 ```
