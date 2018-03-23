@@ -13,6 +13,9 @@
 ***
 
 ```lua
+-- timer 标记
+delayTag = 0
+
 -- 向mailbox订阅 timer_arrive 消息
 listen(eid.timer.timer_arrive, function(args)
 	
