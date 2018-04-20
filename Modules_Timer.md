@@ -31,7 +31,7 @@ end)
 -- 向timer模块申请一个 延时1000毫秒的timer
 dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
 ```
-
+***
 ### 性能测试
 * delay_milliseconds
 * remove_timer
