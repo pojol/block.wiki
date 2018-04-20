@@ -3,7 +3,7 @@
 
 ***
 
-### interface
+### 事件接口
 * [delay_milliseconds](https://github.com/pojol/gsf/wiki/Events#timer)
 * [delay_day](https://github.com/pojol/gsf/wiki/Events#timer)
 * [delay_month](https://github.com/pojol/gsf/wiki/Events#timer)
@@ -12,6 +12,7 @@
 
 ***
 
+### 用例
 ```lua
 -- timer 标记
 delayTag = 0
@@ -30,3 +31,5 @@ end)
 -- 向timer模块申请一个 延时1000毫秒的timer
 dispatch(timerM_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(delayTag, 1000))
 ```
+
+### 性能测试
