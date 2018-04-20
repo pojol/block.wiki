@@ -14,8 +14,8 @@
 
 ### 用例
 ```lua
--- timer 标记
-delayTag = 0
+
+delayTag = 0   -- timer 标记
 
 -- 向mailbox订阅 timer_arrive 消息
 listen(eid.timer.timer_arrive, function(args)
@@ -23,13 +23,15 @@ listen(eid.timer.timer_arrive, function(args)
 	if delayTag == args[1] then
 		DEBUG_LOG("timer", "arrive", "tag:" .. tostring(delayTag))
 			
-		dispatch(timerM_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(delayTag, 1000))
+		dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
 	end
 		
 end)
 
 -- 向timer模块申请一个 延时1000毫秒的timer
-dispatch(timerM_, eid.timer.delay_milliseconds, evpack:delay_milliseconds(delayTag, 1000))
+dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
 ```
 
 ### 性能测试
+* delay_milliseconds
+* remove_timer
