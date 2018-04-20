@@ -35,3 +35,7 @@ dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
 ### 性能测试
 * delay_milliseconds
 * remove_timer
+***
+
+### 注意事项
+* timer 的最低触发时间和最大最小误差值 = app.tick_count
