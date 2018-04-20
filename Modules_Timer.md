@@ -22,7 +22,7 @@ listen(eid.timer.timer_arrive, function(args)
 	
 	if delayTag == args[1] then
 		DEBUG_LOG("timer", "arrive", "tag:" .. tostring(delayTag))
-			
+	        -- 模拟循环定时器
 		dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
 	end
 		
