@@ -4,9 +4,12 @@
 ***
 
 ### 事件接口
-* exec
-* delay
-* remove
+|接口|参数|注释|
+|----|----|:----|
+|exec|nil|驱动timer的函数，用于在进程主循环每帧执行 （block中已经在application中调用，用户无需执行这个函数
+|delay|delay_type|添加一个定时器
+|remove|timer_id|从定时管理器中移除某个定时器
+
 
 ***
 
