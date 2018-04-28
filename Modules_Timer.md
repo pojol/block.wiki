@@ -4,35 +4,34 @@
 ***
 
 ### 事件接口
-* [delay_milliseconds](https://github.com/pojol/gsf/wiki/Events#timer)
-* [delay_day](https://github.com/pojol/gsf/wiki/Events#timer)
-* [delay_month](https://github.com/pojol/gsf/wiki/Events#timer)
-* [remove_timer](https://github.com/pojol/gsf/wiki/Events#timer)
-* [timer_arrive](https://github.com/pojol/gsf/wiki/Events#timer)
+* exec
+* delay
+* remove
 
 ***
 
 ### 用例
+#### c++
+```c++
+   // 按毫秒延时
+   auto _timerID = DELAY(block::utils::delay_milliseconds(1000), [=](){
+      // arrived
+   });
+
+   // 隔天延时（6点10分时触发
+   auto _timerID = DELAY(block::utils::delay_day(6, 10), [=](){
+      // arrived
+   });
+```
+#### lua
 ```lua
+   -- 按毫秒延时
+   _timerID = self:delay(1000, function() 
+      -- arrived
+   end)
 
-delayTag = 0   -- timer 标记
-
--- 向mailbox订阅 timer_arrive 消息
-listen(eid.timer.timer_arrive, function(args)
-	
-	if delayTag == args[1] then
-		DEBUG_LOG("timer", "arrive", "tag:" .. tostring(delayTag))
-	        -- 模拟循环定时器
-		dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
-	end
-		
-end)
-
--- 向timer模块申请一个 延时1000毫秒的timer
-dispatch(timerM_, eid.timer.delay_milliseconds, delayTag, 1000)
-
--- 从模块中移除一个定时器
--- dispatch(timerM_, eid.timer.remove_timer, delayTag)
+   -- 删除某个timer
+   self:delayRmv(_timerID)
 ```
 ***
 ### 性能测试
