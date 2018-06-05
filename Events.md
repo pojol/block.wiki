@@ -13,23 +13,7 @@ APP.getName()
 APP:getName()
 ```
 
-<table>
-
-​	<tr>
-
-​		<td>getModule</td>  
-
-​		<td>v0.0.1</td>  
-
-​		<td>✔</td>
-
-​	</tr>
-
-​	<tr> <td colspan="3">通过moduleName获取对应Module的ID，仅支持静态创建的Module</td>     
-
-​	</tr> 
-
-</table>
+<table><tr><td>getModule</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">通过moduleName获取对应Module的ID，仅支持静态创建的Module</td></tr></table>
 
 ```c++
 //c++
