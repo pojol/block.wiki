@@ -1,4 +1,50 @@
+> block 提供的接口一共有两类，app提供基础型的接口，module提供服务型的接口。 当然用户也可以添加修改自己的服务，为自己的服务定义接口等.
+
+### app
+
+> 基础型接口, 定义位于application.h
+
+| -       |        |      |
+| ------- | ------ | ---- |
+| getName | v0.0.1 | ✔    |
+
+```c++
+//c++
+APP.getName()
+//lua
+APP:getName()
+```
+
+|      |      |      |
+| ---- | ---- | ---- |
+|      |      |      |
+
+<table>
+
+​	<tr>
+
+​		<td>getModule</td>  
+
+​		<td>v0.0.1</td>  
+
+​		<td>✔</td>
+
+​	</tr>
+
+​	<tr> <td colspan="3">合并行</td>     
+
+​	</tr> 
+
+</table>
+
+### module
+
+> 服务型接口, 定义位于event_list.h 和 event_list.lua
+
+
+
 [app](#app)  
+
 > app接口比较特殊，在gsf中只有app提供的接口是可以直接调用的，c++／lua 都可以APP.xxx调用
 <br/>
 
@@ -55,7 +101,7 @@
 
 ## timer
 |事件名|注释|参数列表|事件类型|返回值|状态|
-|:----|:----|:----|:----|:----|:----
+|:----|:----|:----|:----|:----|:----|
 |delay_milliseconds| 延时若干秒触发| tag<br/> milliseconds| dispatch| nil| ✔ |
 |delay_day| 延时一天触发|tag<br/> hour<br/> minute| dispatch | nil| ✔
 |delay_month| 延时一月触发|tag<br/> day<br/> hour<br/> minute| dispatch| nil| ✖
