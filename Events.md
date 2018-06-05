@@ -4,20 +4,30 @@
 
 > 基础型接口, 定义位于application.h
 
-| -       |        |      |
-| ------- | ------ | ---- |
-| getName | v0.0.1 | ✔    |
+<table>
+
+​	<tr>
+
+​		<td>getName</td>  
+
+​		<td>v0.0.1</td>  
+
+​		<td>✔</td>
+
+​	</tr>
+
+​	<tr> <td colspan="3">获取App的名称</td>     
+
+​	</tr> 
+
+</table>
 
 ```c++
 //c++
 APP.getName()
-//lua
+--lua
 APP:getName()
 ```
-
-|      |      |      |
-| ---- | ---- | ---- |
-|      |      |      |
 
 <table>
 
@@ -31,11 +41,20 @@ APP:getName()
 
 ​	</tr>
 
-​	<tr> <td colspan="3">合并行</td>     
+​	<tr> <td colspan="3">通过moduleName获取对应Module的ID，仅支持静态创建的Module</td>     
 
 ​	</tr> 
 
 </table>
+
+```c++
+//c++
+APP.getModule("")
+--lua
+APP:getModule("")
+```
+
+
 
 ### module
 
