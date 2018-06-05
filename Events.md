@@ -1,11 +1,12 @@
 > block 提供的接口一共有两类，app提供基础型的接口，module提供服务型的接口。 当然用户也可以添加修改自己的服务，为自己的服务定义接口等.
 
-|              |                     |                    |             |               |
-| ------------ | ------------------- | ------------------ | ----------- | ------------- |
-| getName      | getModule           | getMachine         | getUUID     | getSystemTick |
-| createModule | createDynamicModule | deleteModule       | run         | exit          |
-| Logger       | tcp_make_acceptor   | tcp_make_connector | new_connect | dis_connect   |
-| kick_connect | Timer               | initCfg            |             |               |
+|               |                     |                    |             |
+| ------------- | ------------------- | ------------------ | ----------- |
+| getName       | getModule           | getMachine         | getUUID     |
+| createModule  | createDynamicModule | deleteModule       | run         |
+| Logger        | tcp_make_acceptor   | tcp_make_connector | new_connect |
+| kick_connect  | Timer               | initCfg            | dis_connect |
+| getSystemTick | exit                |                    |             |
 
 
 
