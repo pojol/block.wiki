@@ -4,70 +4,73 @@
 ***
 
 ## 事件流
-<img src="https://github.com/pojol/utils/blob/master/Tmp/gsf_event_uml.png" width = "60%" />
+<img src="https://github.com/pojol/utils/blob/master/Tmp/gsf_event_uml.png" width = "60%">
 
 ***
 
 ## listen
 > 用于侦听其他模块发送的消息
 
-|-|-|
-|:----|:----|
-|module_id|需要侦听的模块ID
-|event_id|需要侦听的事件ID
-|function|消息的处理函数，返回值Args可以为空
-		
+| 参数     |                                    |
+| -------- | ---------------------------------- |
+| event    | 需要侦听的事件ID                   |
+| function | 消息的处理函数，返回值Args可以为空 |
+
+> 代码样例
+
 ```c++
  // c++
- listen(module_id, event_id, [&](gsf::ArgsPtr args, gsf::CallbackFunc callback = null) {		
+ listen(tcp_make_acceptor, [&](gsf::ArgsPtr args) {	
+     // pop args
      auto _xx = args.pop_xx();		
-     ...
-
-     //callback(...)
+     
+	// todo
  });		
 ```
 ```lua
  -- lua	
- listen(module_id, event_id, function(args, callback) 		
-     _xx = args[1]
-
-     -- callback(...)
+ listen(event, function(args) 		
+    -- pop args
+  	_xx = args[1]
+	
+    -- todo
  end)
 ```
 
 ## dispatch
 > 向某个模块发出一个事件
 
-|-|-|
-|:----|:----|
-|target_module_id|目标模块ID
-|event_id|派发出的事件ID
-|args|事件的参数
+| -      | -              |
+| ------ | -------------- |
+| target | 目标模块ID     |
+| event  | 事件ID         |
+| args   | 携带的参数列表 |
+
+> 代码样例
 
 ```c++
 // c++
-dispatch(target_module_id, event_id, gsf::make_args(...), [&](gsf::ArgsPtr args) {
-    res->pop_xxx();
-})		
-
-//...		
-```		
+dispatch(target, event, block::make_args(...))
+```
 ```lua
 -- lua
-dispatch(target_module_id, event_id, evpack:xxx( ... ), function(args)
-    res = args[1]
-end)
+dispatch(target, event, args...)
 ```
 
-## rpc
+
+
+## rpc (后续支持
+
 > 跨进程事件,在App::Config 中可以配置rpc消息的超时时间.
 
-|-|-|
-|:----|:----|
-|rpc_event|远程事件ID，他们他们需要被定义在event::distributed的区间中
-|module_id|自身的模块ID
-|args|事件的参数
-|callback|事件的回掉函数可以为空，如果不为空则必然会返回，succ代表成功，process如果不为-1则代表有多次返回，args为返回的参数
+| -        | -                                                            |
+| -------- | ------------------------------------------------------------ |
+| event    | 远程事件ID，他们他们需要被定义在event::distributed的区间中   |
+| self_id  | 自身的模块ID                                                 |
+| args     | 事件的参数                                                   |
+| callback | 事件的回掉函数可以为空，如果不为空则必然会返回，succ代表成功，process如果不为-1则代表有多次返回，args为返回的参数 |
+
+> 代码样例
 
 ```c++		
 // c++
