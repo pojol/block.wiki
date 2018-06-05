@@ -4,23 +4,7 @@
 
 > 基础型接口, 定义位于application.h
 
-<table>
-
-​	<tr>
-
-​		<td>getName</td>  
-
-​		<td>v0.0.1</td>  
-
-​		<td>✔</td>
-
-​	</tr>
-
-​	<tr> <td colspan="3">获取App的名称</td>     
-
-​	</tr> 
-
-</table>
+<table><tr><td>getName</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">获取App的名</td></tr></table>
 
 ```c++
 //c++
