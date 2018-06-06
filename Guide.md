@@ -8,10 +8,8 @@
 
 3. [Timer](https://github.com/pojol/gsf/wiki/Guide_Timer)
 
-4. Echo
-   - [client](https://github.com/pojol/gsf/wiki/Guide_Echo_Client)
-   - [server](https://github.com/pojol/gsf/wiki/Guide_Echo_Server)
-
+4. [Echo](https://github.com/pojol/gsf/wiki/Guide_Echo)
+   
 5. [Database](https://github.com/pojol/gsf/wiki/Guide_Mysql)
 
 6. Hotfix
