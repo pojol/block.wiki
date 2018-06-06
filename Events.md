@@ -1,14 +1,66 @@
+---
+<table>
+    <tr>
+        <td colspan="3"><b>core</b></td>
+    </tr>
+    <tr>
+        <td>listen</td>
+        <td>dispatch</td>
+        <td>boardcast</td>
+    </tr>
+    <tr>
+        <td colspan="3"><b>interface</b></td>
+    </tr>
+    <tr>
+        <td>getModule</td>
+        <td>getName</td>
+        <td>getMachine</td>
+    </tr>
+    <tr>
+        <td>getUUID</td>
+        <td>getSystemTick</td>
+        <td>createModule</td>
+    </tr>
+    <tr>
+        <td>createDynamicModule</td>
+        <td>deleteModule</td>
+        <td>initCfg</td>
+    </tr>
+        <tr>
+        <td>run</td>
+        <td>exit</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="3"><b>utils</b></td>
+    </tr>
+    <tr>
+        <td>Logger</td>
+        <td>Timer</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="3"><b>event</b></td>
+    </tr>
+    <tr>
+        <td>base::module_init_succ</td>
+        <td>base::module_shut_succ</td>
+        <td>lua::reload</td>
+    </tr>
+    <tr>
+        <td>network::tcp_make_connector</td>
+        <td>network::tcp_make_acceptor</td>
+        <td>network::new_connect</td>
+    </tr>
+    <tr>
+        <td>network::kick_connect</td>
+        <td>network::dis_connect</td>
+        <td>db::connect</td>
+    </tr>
+</table>
+---
+
 > block 提供的接口一共有两类，app提供基础型的接口，module提供服务型的接口。 当然用户也可以添加修改自己的服务，为自己的服务定义接口等.
-
-|               |                     |                    |             |
-| ------------- | ------------------- | ------------------ | ----------- |
-| getName       | getModule           | getMachine         | getUUID     |
-| createModule  | createDynamicModule | deleteModule       | run         |
-| Logger        | tcp_make_acceptor   | tcp_make_connector | new_connect |
-| kick_connect  | Timer               | initCfg            | dis_connect |
-| getSystemTick | exit                |                    |             |
-
-
 
 
 
