@@ -1,72 +1,50 @@
 > 这个用例主要看下怎么初始化一个基于脚本的gsf app。
-1. 构建，配置App
-2. 添加需要依赖的内置Module
-3. 添加控制脚本的Module
-4. 编写脚本， 在脚本中输出hello,world!
-<br/>
-
+>
 > 完整代码位于 script/hello_world.lua
 
-1. 
+
+block 框架中的所有脚本都需要被一个c++ module代理，每个lua module 实际上就是一个lua状态机。
+
 ```c++
 #include <core/application.h>
 #include <core/event.h>
 
-// 构建app
-gsf::Application app;
-// 构建app config, 具体的配置项可看结构内的定义。
-gsf::AppConfig cfg;
-// 通过app config 初始化app
-app.init_cfg(cfg);
-```
-2.
-```c++
-#include <log/log.h>
-#include <lua_proxy/lua_proxy.h>
-
-// 创建log module
-APP.create_module(new gsf::modules::LogModule);
-// 创建lua proxy module 用于c++/lua的交互，和lua module的管理。
-APP.create_module(new gsf::modules::LuaProxyModule);
-```
-
-3. 
-```c++
-class TestLuaModuleCtl
-	: public gsf::Module
-	, public gsf::IEvent
+// 建立一个代理脚本的类
+class TestLuaModule
+	: public block::modules::LuaAdapterModule
 {
 public:
-	TestLuaModuleCtl()
-		: Module("TestLuaModuleCtl")
-	{}
-
-	virtual ~TestLuaModuleCtl() {}
-
-	void before_init()
+	TestLuaModule()
+		: block::modules::LuaAdapterModule("TestLuaModule")
 	{
-		luaproxy_m_ = APP.get_module("LuaProxyModule");
-		assert(luaproxy_m_ != gsf::ModuleNil);
+		// 指定脚本的路径和文件名
+		dir_ = "C:/github/blockSample/script";
+		name_ = "hello_world.lua";
 	}
 
-	void init()
-	{
-		dispatch(luaproxy_m_
-                     , eid::lua_proxy::create
-                     , gsf::make_args(get_module_id(), "hello_world.lua"));
-	}
-
-private :
-	uint32_t luaproxy_m_ = gsf::ModuleNil;
+private:
 };
 
-// 创建一个lua module 的c++代理， gsf中所有的lua module都需要一个c++代理，用于管理这个lua module的生命周期。
-APP.create_module(new TestLuaModuleCtl);
-```
+int main()
+{
+    // 构建App
+	block::Application app;
+	block::AppConfig cfg;
+	APP.initCfg(cfg);
 
-4.
-```lua
--- 将 hello_world.lua 脚本文件放置在可执行程序当前目录的 script目录下。
+    // 将Module注册到App
+	APP.createModule(new TestLuaModule);
+
+    // 进入主循环
+	APP.run();
+
+	return 0;
+}
+```
+2. lua
+
+```c++
+-- 创建一个lua module
 module = {
 	before_init = function(dir) end,
 	init = function() end,
@@ -75,15 +53,7 @@ module = {
 	after_shut = function() end,
 }
 
-module.before_init = function(dir)
-	local package_path = {}
-	table.insert(package_path, dir .. "/common/?.lua")
-	package.path = table.concat(package_path, ';')
-
-	require "utils"
-end
-
 module.init = function()
-	INFO_LOG("test", "hello, gsf!")
+	self:logInfo("[M]hw [F]init hello, gsf!")
 end
 ```
