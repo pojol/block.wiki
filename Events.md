@@ -48,14 +48,14 @@
         <td colspan="3"><b>event</b></td>
     </tr>
     <tr>
-        <td>base::module_init_succ</td>
-        <td>base::module_shut_succ</td>
-        <td>lua::reload</td>
+        <td>module_init_succ</td>
+        <td>module_shut_succ</td>
+        <td>script_reload</td>
     </tr>
     <tr>
-        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_make_connector">tcp_make_connector</a></td>
-        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_make_acceptor">tcp_make_acceptor</a></td>
-        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_new_connect">tcp_new_connect</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_make_connector">tcp_make_connector</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_make_acceptor">tcp_make_acceptor</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_new_connect">tcp_new_connect</a></td>
     </tr>
     <tr>
         <td><a href="https://github.com/pojol/block/wiki/Events#tcp_kick_connect">tcp_kick_connect</a></td>
