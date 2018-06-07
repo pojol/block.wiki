@@ -58,7 +58,7 @@
         <td>network::new_connect</td>
     </tr>
     <tr>
-        <td>network::kick_connect</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#kick_connect">kick_connect</a></td>
         <td>network::dis_connect</td>
         <td>network::send</td>
     </tr>
@@ -312,7 +312,9 @@ end)
 
 
 
-<table><tr><td>kick_connect</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">踢掉某个现有的连接</td></tr></table>
+#### kick_connect 
+
+> 踢掉某个现有的连接  v0.0.1  ✔
 
 ```lua
 --lua
