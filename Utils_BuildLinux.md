@@ -1,16 +1,31 @@
 - supported compilers , gcc4.9+
 - depend cmake2.8+ 
 
-1. cd gsf
-2. python3 install.py
-3. mkdir build
-4. cd build
-5. cmake ..
-6. make
+
+
+step 1 :
+
+> cd block
+
+setp 2:
+
+> python install.py
+
+setp 3:
+
+> mkdir build & cd bulid
+
+setp 4:
+
+> cmake .. 
+>
+> make
+
+
 
 ***
 
-编译glog错误
+> 一些三方错误收集
 
 err 1:
 	CDPATH="${ZSH_VERSION+.}:" && cd . && aclocal-1.14 -I m4
@@ -23,7 +38,7 @@ err 1:
 	cd autoconf-2.69
 	./configure
 	make && make install
-
+	
 	cd automake-1.14
 	./configure
 	make && make install
@@ -34,3 +49,17 @@ err 2:
 
 	fix:
 	autoreconf -i
+
+
+err 3:
+
+autoreconf: configure.ac: not using Libtool 
+
+autoreconf: running: /usr/local/bin/autoconf --force configure.ac:101: error: possibly undefined macro: AC_PROG_LIBTOOL       
+
+If this token and others are legitimate, please use m4_pattern_allow. 
+
+```c++
+run $ aclocal $ libtoolize
+```
+
