@@ -8,6 +8,8 @@
         <td>dispatch</td>
         <td>boardcast</td>
     </tr>
+</table>
+<table>
     <tr>
         <td colspan="3"><b>interface</b></td>
     </tr>
@@ -31,6 +33,8 @@
         <td>exit</td>
         <td></td>
     </tr>
+</table>
+<table>
     <tr>
         <td colspan="3"><b>utils</b></td>
     </tr>
@@ -39,6 +43,8 @@
         <td>Timer</td>
         <td></td>
     </tr>
+</table>
+<table>
     <tr>
         <td colspan="3"><b>event</b></td>
     </tr>
@@ -55,7 +61,27 @@
     <tr>
         <td>network::kick_connect</td>
         <td>network::dis_connect</td>
+        <td>network::send</td>
+    </tr>
+    <tr>
+        <td>network::recv</td>
         <td>db::connect</td>
+        <td>db::execSql</td>
+    </tr>
+    <tr>
+        <td>db::update</td>
+        <td>db::load</td>
+        <td>db::insert</td>
+    </tr>
+    <tr>
+	<td>node::create</td>
+	<td>node::regist</td>
+	<td>coordinat::regist</td>
+    </tr>
+    <tr>
+	<td>coordinat::unregist</td>
+	<td>coordinat::adjust_weight</td>
+	<td>coordinat::select</td>
     </tr>
 </table>
 ---
