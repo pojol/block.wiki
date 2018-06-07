@@ -14,23 +14,23 @@
         <td colspan="3"><b>interface</b></td>
     </tr>
     <tr>
-        <td>getModule</td>
-        <td>getName</td>
-        <td>getMachine</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getModule">getModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getName">getName</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getMachine">getMachine</a></td>
     </tr>
     <tr>
-        <td>getUUID</td>
-        <td>getSystemTick</td>
-        <td>createModule</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getUUID">getUUID</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getSystemTick">getSystemTick</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#createModule">createModule</a></td>
     </tr>
     <tr>
-        <td>createDynamicModule</td>
-        <td>deleteModule</td>
-        <td>initCfg</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#createDynamicModule">createDynamicModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#deleteModule">deleteModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#initCfg">initCfg</a></td>
     </tr>
         <tr>
-        <td>run</td>
-        <td>exit</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#run">run</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#exit">exit</a></td>
         <td></td>
     </tr>
 </table>
@@ -39,8 +39,8 @@
         <td colspan="3"><b>utils</b></td>
     </tr>
     <tr>
-        <td>Logger</td>
-        <td>Timer</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#Logger">Logger</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#Timer">Timer</a></td>
     </tr>
 </table>
 <table>
@@ -53,17 +53,17 @@
         <td>lua::reload</td>
     </tr>
     <tr>
-        <td>network::tcp_make_connector</td>
-        <td>network::tcp_make_acceptor</td>
-        <td>network::new_connect</td>
+        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_make_connector">tcp_make_connector</a></td>
+        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_make_acceptor">tcp_make_acceptor</a></td>
+        <td>network::<a href="https://github.com/pojol/block/wiki/Events#tcp_new_connect">tcp_new_connect</a></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/pojol/block/wiki/Events#kick_connect">kick_connect</a></td>
-        <td>network::dis_connect</td>
-        <td>network::send</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_kick_connect">tcp_kick_connect</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_dis_connect">tcp_dis_connect</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_send">tcp_send</a></td>
     </tr>
     <tr>
-        <td>network::recv</td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#tcp_recv">tcp_recv</a></td>
         <td>db::connect</td>
         <td>db::execSql</td>
     </tr>
@@ -101,7 +101,9 @@
 
 > 基础型接口, 定义位于application.h
 
-<table><tr><td>getName</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">获取App的名</td></tr></table>
+#### getName
+
+> 获取App的名称  v0.0.1  ✔
 
 ```c++
 //c++
@@ -112,7 +114,9 @@ _appName = APP:getName()
 
 
 
-<table><tr><td>getModule</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">通过moduleName获取对应Module的ID，仅支持静态创建的Module</td></tr></table>
+#### getModule
+
+> 通过moduleName获取对应Module的ID，仅支持静态创建的Module   v0.0.1  ✔
 
 ```c++
 //c++
@@ -123,7 +127,9 @@ _moduleID = APP:getModule("")
 
 
 
-<table><tr><td>getMachine</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">获得机器ID，在AppConfig中设置。</td></tr></table>
+#### getMachine
+
+> 获得机器ID，在AppConfig中设置。   v0.0.1  ✔ 
 
 ```c++
 //c++
@@ -134,7 +140,9 @@ _machineID = APP:getMachine()
 
 
 
-<table><tr><td>getUUID</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">获得唯一ID（保证集群内唯一</td></tr></table>
+#### getUUID
+
+> 获得唯一ID（保证集群内唯一   v0.0.1  ✔ 
 
 ```c++
 //c++
@@ -145,7 +153,9 @@ _uuid = APP:getUUID()
 
 
 
-<table><tr><td>getSystemTick</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">获得当前的系统毫秒数</td></tr></table>
+#### getSystemTick
+
+> 获得当前的系统毫秒数   v0.0.1  ✔ 
 
 ```c++
 //c++
@@ -156,7 +166,9 @@ _tick = APP:getSystemTick()
 
 
 
-<table><tr><td>initCfg</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">通过配置初始化App</td></tr></table>
+#### initCfg
+
+> 通过配置初始化App  v0.0.1  ✔
 
 ```c++
 //c++ only
@@ -167,7 +179,9 @@ APP.initCfg(cfg)
 
 
 
-<table><tr><td>createModule</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">创建一个静态模块</td></tr></table>
+#### createModule
+
+> 创建一个静态模块  v0.0.1  ✔
 
 ```c++
 //c++ only
@@ -176,7 +190,9 @@ App.createModule(new block::xxxModule)
 
 
 
-<table><tr><td>createDynamicModule</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">动态创建一个模块</td></tr></table>
+#### createDynamicModule
+
+> 动态创建一个模块  v0.0.1  ✔
 
 ```c++
 //动态创建的Module 需要在c++层预定义
@@ -196,7 +212,9 @@ _moduleID = App:createDynamicModule("XXModule")
 
 
 
-<table><tr><td>deleteModule</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">通过ModuleID删除一个注册在App内的Module</td></tr></table>
+#### deleteModule
+
+> 通过ModuleID删除一个注册在App内的Module  v0.0.1  ✔
 
 ```c++
 //c++
@@ -207,7 +225,9 @@ APP:deleteModule()
 
 
 
-<table><tr><td>run</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">驱动进程进入帧循环</td></tr></table>
+#### run
+
+> 驱动进程进入帧循环  v0.0.1  ✔
 
 ```c++
 //c++ only
@@ -216,7 +236,9 @@ App.run()
 
 
 
-<table><tr><td>exit</td> <td>v0.0.1</td><td>✖</td></tr><tr><td colspan="3">驱动进程进入退出逻辑</td></tr></table>
+#### exit
+
+> 驱动进程进入退出逻辑  v0.0.1  ✔
 
 ```c++
 //c++
@@ -229,7 +251,9 @@ APP:exit()
 
 ***
 
-<table><tr><td>Timer</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">Timer</td></tr></table>
+#### Timer
+
+> utils::timer
 
 ```c++
 //c++
@@ -249,7 +273,9 @@ end)
 
 
 
-<table><tr><td>Logger</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">Logger</td></tr></table>
+#### Logger
+
+> utils::logger
 
 ```c++
 //c++
@@ -272,7 +298,9 @@ self:logInfo("" .. "")
 
 > 服务型接口, 定义位于event_list.h 和 event_list.lua
 
-<table><tr><td>tcp_make_acceptor</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">创建一个TCP接收器</td></tr></table>
+#### tcp_make_acceptor
+
+> 创建一个TCP接收器   v0.0.1  ✔
 
 ```lua
 --lua
@@ -281,7 +309,9 @@ dispatch(acceptor_m_, eid.network.tcp_make_acceptor, "127.0.0.1", 8001)
 
 
 
-<table><tr><td>tcp_make_connector</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">创建一个TCP连接器</td></tr></table>
+#### tcp_make_connector
+
+> 创建一个TCP连接器    v0.0.1  ✔
 
 ```lua
 --lua
@@ -290,7 +320,9 @@ dispatch(conn_m_, eid.network.tcp_make_connector, "127.0.0.1", 8001)
 
 
 
-<table><tr><td>new_connect</td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">接收到一个新的连接（适用于 acceptor</td></tr></table>
+####tcp_new_connect
+
+> 接收到一个新的连接（适用于 acceptor   v0.0.1  ✔
 
 ```lua
 --lua
@@ -301,7 +333,9 @@ end)
 
 
 
-<table><tr><td>dis_connect </td> <td>v0.0.1</td><td>✔</td></tr><tr><td colspan="3">连接被断开, 只有连接错误才会收到这条事件（服务器主动kick不会</td></tr></table>
+#### tcp_dis_connect 
+
+> 连接被断开, 只有连接错误才会收到这条事件（服务器主动kick不会   v0.0.1  ✔
 
 ```lua
 --lua
@@ -312,7 +346,7 @@ end)
 
 
 
-#### kick_connect 
+#### tcp_kick_connect 
 
 > 踢掉某个现有的连接  v0.0.1  ✔
 
