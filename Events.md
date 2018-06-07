@@ -14,19 +14,19 @@
         <td colspan="3"><b>interface</b></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/pojol/block/wiki/Events#getModule">getModule</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#getName">getName</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#getMachine">getMachine</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getmodule">getModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getname">getName</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getmachine">getMachine</a></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/pojol/block/wiki/Events#getUUID">getUUID</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#getSystemTick">getSystemTick</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#createModule">createModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getuuid">getUUID</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#getsystemtick">getSystemTick</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#createmodule">createModule</a></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/pojol/block/wiki/Events#createDynamicModule">createDynamicModule</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#deleteModule">deleteModule</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#initCfg">initCfg</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#createdynamicmodule">createDynamicModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#deletemodule">deleteModule</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#initcfg">initCfg</a></td>
     </tr>
         <tr>
         <td><a href="https://github.com/pojol/block/wiki/Events#run">run</a></td>
@@ -39,8 +39,8 @@
         <td colspan="3"><b>utils</b></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/pojol/block/wiki/Events#Logger">Logger</a></td>
-        <td><a href="https://github.com/pojol/block/wiki/Events#Timer">Timer</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#logger">Logger</a></td>
+        <td><a href="https://github.com/pojol/block/wiki/Events#timer">Timer</a></td>
     </tr>
 </table>
 <table>
@@ -64,23 +64,23 @@
     </tr>
     <tr>
         <td><a href="https://github.com/pojol/block/wiki/Events#tcp_recv">tcp_recv</a></td>
-        <td>db::connect</td>
-        <td>db::execSql</td>
+        <td>db_connect</td>
+        <td>db_execSql</td>
     </tr>
     <tr>
-        <td>db::update</td>
-        <td>db::load</td>
-        <td>db::insert</td>
+        <td>db_update</td>
+        <td>db_load</td>
+        <td>db_insert</td>
     </tr>
     <tr>
-	<td>node::create</td>
-	<td>node::regist</td>
-	<td>coordinat::regist</td>
+	<td>node_create</td>
+	<td>node_regist</td>
+	<td>coordinat_regist</td>
     </tr>
     <tr>
-	<td>coordinat::unregist</td>
-	<td>coordinat::adjust_weight</td>
-	<td>coordinat::select</td>
+	<td>coordinat_unregist</td>
+	<td>coordinat_adjust_weight</td>
+	<td>coordinat_select</td>
     </tr>
 </table>
 ---
