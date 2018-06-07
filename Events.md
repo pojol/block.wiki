@@ -41,7 +41,6 @@
     <tr>
         <td>Logger</td>
         <td>Timer</td>
-        <td></td>
     </tr>
 </table>
 <table>
