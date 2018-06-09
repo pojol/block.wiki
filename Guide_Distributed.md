@@ -25,10 +25,6 @@ Note right of nodeA: 查询是否有module信息（假设有
 nodeA->nodeB: 将rpc消息发送到 权重值最大的Node B
 nodeB->moduleB: 将消息转交给本地的module mailbox
 ```
-``` seq
-
-
-```
 
 #### node
 
