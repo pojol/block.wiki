@@ -1,9 +1,9 @@
 
 
 ```seq
-nodeA->root: ①建立连接
-nodeA->root: ②将向分布式网络开放的Module注册进Coordinat
-root->nodeA: ③将Coordinat信息回复给A
+    nodeA->root: ①建立连接
+    nodeA->root: ②将向分布式网络开放的Module注册进Coordinat
+    root->nodeA: ③将Coordinat信息回复给A
 nodeB->root: ①建立连接
 nodeB->root: ②将向分布式网络开放的Module注册进Coordinat
 root->nodeB: ③将Coordinat信息回复给B
