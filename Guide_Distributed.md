@@ -1,4 +1,4 @@
-`regist sequence` 
+
 
 ```seq
 nodeA->root: ①建立连接
@@ -17,7 +17,7 @@ nodeA->nodeC: ①建立连接
 root->nodeB: ④将Coordinat信息进行广播（广播给B
 nodeB->nodeC: ①建立连接
 ```
-`rpc sequence`
+
 
 ```seq
 moduleA->nodeA: rpc(moduleName, args, callback)
