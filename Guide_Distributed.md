@@ -1,6 +1,6 @@
 `regist sequence` 
 
-```sequence
+```seq
 nodeA->root: ①建立连接
 nodeA->root: ②将向分布式网络开放的Module注册进Coordinat
 root->nodeA: ③将Coordinat信息回复给A
@@ -17,22 +17,18 @@ nodeA->nodeC: ①建立连接
 root->nodeB: ④将Coordinat信息进行广播（广播给B
 nodeB->nodeC: ①建立连接
 ```
-
 `rpc sequence`
 
-``` sequence
+```seq
 moduleA->nodeA: rpc(moduleName, args, callback)
 Note right of nodeA: 查询是否有module信息（假设有
 nodeA->nodeB: 将rpc消息发送到 权重值最大的Node B
 nodeB->moduleB: 将消息转交给本地的module mailbox
-
+```
+``` seq
 
 
 ```
-
-
-
-
 
 #### node
 
