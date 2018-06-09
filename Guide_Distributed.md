@@ -1,3 +1,5 @@
+> sequence diagram 部分的图像需要用标准markdown解析
+
 `regist sequence` 
 
 ```sequence
