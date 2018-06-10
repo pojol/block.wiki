@@ -33,10 +33,7 @@ nodeB->moduleB: 将消息转交给本地的module mailbox
 
 #### node
 
-> 主要职责
-
-1. 管理和root之间的链接
-2. 管理rpc消息
+> node module 主要用于管理 和 root节点的连接关系， 维护本地的coordinate 信息，以及rpc 调用信息。
 
 ```lua
 --config
@@ -53,6 +50,37 @@ nodeB->moduleB: 将消息转交给本地的module mailbox
     -- app 中需要被注册进root的module列表 (服务列表
     { {"moduleName", moduleID}, }
 }
+```
 
+#### coordinate
+
+> 在集群中需要一个coordinate服务保存所有的node信息，并对所有服务进行变化广播。 因为是所有节点的中枢所以这个服务不太推荐添加其他业务逻辑以保证最低可能的宕机风险。
+
+
+
+#### 使用
+
+```lua
+-- setp 1:
+node_cfg = {
+    -- ...
+}
+dispatch(node_m_, event.node_init, node_cfg)
+```
+
+```lua
+-- setp 2:
+listen(event.module_init_succ, function(args)
+	-- node init success!
+    
+     -- 如果callback == nil 则不返回任何信息
+     -- res = {
+     	-- code : 错误码, 成功 | 超时错误 | 逻辑业务错误
+     	-- info : {}
+     --}
+     rpc("moduleName", event.xxx, args, function(args)
+     	
+     end)
+end)
 ```
 
