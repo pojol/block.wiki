@@ -1,4 +1,4 @@
-> 这个用例主要看下怎么初始化一个基于脚本的gsf app。
+> 这个用例主要看下怎么初始化一个基于脚本的block app。
 >
 > 完整代码位于 script/hello_world.lua
 
