@@ -13,5 +13,7 @@
 
 ***
 
-[FAQ](https://github.com/pojol/gsf/wiki/FAQ) <br/>
+[FAQ](https://github.com/pojol/gsf/wiki/FAQ)
+
+版本信息
 

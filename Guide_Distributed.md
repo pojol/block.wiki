@@ -84,3 +84,24 @@ listen(event.module_init_succ, function(args)
 end)
 ```
 
+
+
+1. 如何进行远程调用（rpc
+   1. 管理连接状态
+   2. 通知异常状态
+2. 服务不可用时的恢复流程
+   1. 不做高可用，保存故障现场
+   2. 数据要进行灾备处理
+   3. 处理业务的时候要考虑到服务不可用
+
+```c++
+dispatch(event::rpc, args)
+listen(event::rpc_callback, func(args, count succ, msg) 
+    if !succ {
+        warning(msg)
+        // todo
+    }
+end)
+
+```
+
