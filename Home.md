@@ -11,6 +11,27 @@
 
 
 
+```lua
+-- 目录结构一览
+
+block
+├── event_list.h
+├── core
+│   ├── application
+│   ├── module
+│   ├── args
+├── modules
+│   ├── dbProxy
+│   ├── distributed
+│   ├── luaAdapter
+│   └── network
+└── utils
+```
+
+
+
+
+
 ***
 
 [FAQ](https://github.com/pojol/gsf/wiki/FAQ)
