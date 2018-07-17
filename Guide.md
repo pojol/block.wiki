@@ -16,9 +16,4 @@
 
 6. Hotfix
 
-7. Distributed
-   - client
-   - login server (1 ~ N)
-   - game servers (1 ~ N)
-   - db server (1 ~ N)
-   - root server
+7. Rpc
