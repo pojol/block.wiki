@@ -28,17 +28,17 @@ private:
 int main()
 {
     // 构建App
-	block::Application app;
-	block::AppConfig cfg;
-	APP.initCfg(cfg);
+    block::Application app;
+    block::AppConfig cfg;
+    APP.initCfg(cfg);
 
     // 将Module注册到App
-	APP.createModule(new TestLuaModule);
+    APP.createModule(new TestLuaModule);
 
     // 进入主循环
-	APP.run();
+    APP.run();
 
-	return 0;
+    return 0;
 }
 ```
 2. lua
@@ -54,6 +54,6 @@ module = {
 }
 
 module.init = function()
-	self:logInfo("[M]hw [F]init hello, gsf!")
+	self:logInfo("hello, gsf!")
 end
 ```
